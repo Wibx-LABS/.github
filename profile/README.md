@@ -1,52 +1,59 @@
-# WIBX LABS DEPARTMENT
+# Wibx Labs
+
+Departamento interno da [WIBX Company](https://wibx.io) que remove os limites estruturais que impedem a
+empresa de operar em escala. O Labs entra nos departamentos, transfere capacidade para quem está mais perto
+do problema e deixa sistemas que o próprio departamento mantém, sem precisar que o Labs volte.
+
+**Capacidade transferida, não trabalho entregue.**
+
+O Labs não é balcão de serviço, não é consultoria interna e não fica como dono do que constrói.
+
+**Time:** [Caio Maciel](https://github.com/kvag0), [Pedro Escaleira](https://github.com/EscaleiraP)
+
+## Ciclo de um engajamento
+
+| Etapa | O que acontece |
+|---|---|
+| 0 · Baseline | A medição de antes é capturada e conferida. Sem baseline, sem engajamento. |
+| 1 · Prova | Validação antes da entrega. Nada é entregue sem prova. |
+| 2 · Entrega | O sistema passa para o departamento e o Labs sai. Começa a observação. |
+| 3 · Observação | Um mês sem ajuda do Labs, com telemetria coletada à distância. |
+| 4 · Certificação | Revisão dos dados, dono e manutenção confirmados. Engajamento encerrado. |
+
+## O que buscamos
+
+- **Autonomia:** menos dependência de uma pessoa ou de um gargalo específico.
+- **Escala:** aguentar de 10x a 1000x o volume sem falha estrutural.
+
+## O que é público aqui
+
+A maior parte dos repositórios é privada e o acesso é por convite. Os públicos:
+
+| Repositório | O que é |
+|---|---|
+| [`wibx-skills`](https://github.com/Wibx-LABS/wibx-skills) | Skills de IA da Wibx para Claude Code e Hermes: campanhas, apresentações, marca, segurança e engenharia |
+
+Forks de projetos abertos que usamos e acompanhamos, cada um com a licença do projeto original:
+[`rtk`](https://github.com/Wibx-LABS/rtk), [`caveman`](https://github.com/Wibx-LABS/caveman),
+[`ponytail`](https://github.com/Wibx-LABS/ponytail), [`graphify`](https://github.com/Wibx-LABS/graphify),
+[`gsd-core`](https://github.com/Wibx-LABS/gsd-core), [`joern`](https://github.com/Wibx-LABS/joern),
+[`OpenWA`](https://github.com/Wibx-LABS/OpenWA).
+
+## Como colaboramos
+
+- Toda mudança entra por branch e pull request, revisada antes do merge. Nunca direto na `main`.
+- Títulos em [conventional commits](https://www.conventionalcommits.org/), textos em português.
+- Segredo, credencial e dado de cliente nunca entram no git.
+- Vulnerabilidade se reporta em privado: veja [SECURITY.md](https://github.com/Wibx-LABS/.github/blob/main/SECURITY.md).
+
+## Direitos
+
+© 2026 WIBX Company. Os repositórios privados desta organização são propriedade da WIBX Company e nenhuma
+licença de uso é concedida sem acordo escrito. Os repositórios públicos seguem a licença indicada em cada um;
+os forks mantêm a licença do projeto original.
+
+---
 
 <p align="center">
-  <pre>
- █████         █████████   ███████████   █████████ 
-░░███         ███░░░░░███ ░░███░░░░░███ ███░░░░░███
- ░███        ░███    ░███  ░███    ░███░███    ░░░ 
- ░███        ░███████████  ░██████████ ░░█████████ 
- ░███        ░███░░░░░███  ░███░░░░░███ ░░░░░░░░███
- ░███      █ ░███    ░███  ░███    ░███ ███    ░███
- ███████████ █████   █████ ███████████ ░░█████████ 
-░░░░░░░░░░░ ░░░░░   ░░░░░ ░░░░░░░░░░░   ░░░░░░░░░  
-  </pre>
-  <strong>Capability transferred, not work delivered</strong>
+  Regido pelo Operating Charter do Labs. Construído e mantido pelo <strong>Wibx Labs</strong>. Desde 2026.
 </p>
-
->WibX Labs exists to remove the structural limits that prevent the company from operating at scale. It embeds inside departments, transfers capability to the people closest to the problem, and leaves behind systems those departments own and never require Labs to return to.
-
-**Team** : [Caio Maciel](https://github.com/kvag0), [Pedro Escaleira](https://github.com/EscaleiraP) 
-
----
-# **Engagement Lifecycle**
-
-```
-0 · Baseline        Pre-engagement measurement captured. No baseline, no engagement.
-1 · Proof           Nothing is handed off unproven.
-2 · Handoff         Deliverable transfers. Labs extracts here.
-3 · Observation     One month, unsupervised.
-4 · Certification   Reviewed, owner confirmed, engagement closed.
-```
-
----
-# **Outcome Primitives**
-
-## **Autonomy**
-
-> Reduce dependency on a specific individual or gatekeeper.
-> 
-
-## **Scalability**
-
-> Survive 10x–1000x volume without structural failure.
-> 
-
----
-
-<p align="center">
-  Governed by the <strong><a href="https://app.notion.com/p/2e1cef373b5681e5934dfff1a272224b">Operating Charter v1.0</a></strong><br>
-  <strong>Built and maintained by the Wibx Labs team. Since 2026</strong>
-</p>
-
-
