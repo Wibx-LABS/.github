@@ -1,10 +1,15 @@
-# Wibx Labs
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./imagens/topo-alta-parado.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./imagens/topo-larga-parado.webp">
+  <source media="(max-width: 600px)" srcset="./imagens/topo-alta.webp">
+  <img src="./imagens/topo-larga.webp" width="100%" alt="Wibx Labs. Capacidade transferida, não trabalho entregue.">
+</picture>
+</p>
 
 Departamento interno da [WIBX Company](https://wibx.io) que remove os limites estruturais que impedem a
 empresa de operar em escala. O Labs entra nos departamentos, transfere capacidade para quem está mais perto
 do problema e deixa sistemas que o próprio departamento mantém, sem precisar que o Labs volte.
-
-**Capacidade transferida, não trabalho entregue.**
 
 O Labs não é balcão de serviço, não é consultoria interna e não fica como dono do que constrói.
 
